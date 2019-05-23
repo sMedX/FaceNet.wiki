@@ -1,9 +1,9 @@
 ## Trained facenet model 
 
 [20190410-013706](https://github.com/sMedX/FaceNet/releases/tag/0.1) 
-
-Validation
-Dataset /media/a/datasets/megaface/megaface_mtcnnaligned_160
+ 
+* Validation
+* Dataset /media/a/datasets/megaface/megaface_mtcnnaligned_160
 Number of folders 300
 Number of images 54389
 Distance metric: 1
