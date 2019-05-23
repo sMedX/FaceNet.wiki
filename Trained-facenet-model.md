@@ -1,6 +1,6 @@
 ## Trained facenet model 
 
-[20190410-013706] (https://github.com/sMedX/FaceNet/releases/tag/0.1)
+[[20190410-013706](https://github.com/sMedX/FaceNet/releases/tag/0.1)] 
 
 Validation
 Dataset /media/a/datasets/megaface/megaface_mtcnnaligned_160
