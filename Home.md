@@ -9,10 +9,10 @@ This is a TensorFlow implementation of the face recognizer described in the pape
 ## Compatibility
 The code is tested using Tensorflow r1.7 under Ubuntu 16.04 LTS with Python Python 3.5. 
 
-## Pre-trained models
+## Trained models
 | Model name      | LFW accuracy | Training dataset | Architecture |
 |-----------------|--------------|------------------|-------------|
-| [20180402-114759](https://drive.google.com/open?id=1EXPBSXwTaqrSC0OhUdXNmKSh9qJUQ55-) | 0.9965        | VGGFace2      | [Inception ResNet v1](https://github.com/davidsandberg/facenet/blob/master/src/models/inception_resnet_v1.py) |
+| [20190410-013706](https://github.com/sMedX/FaceNet/tree/master/models/20190410-013706) | 0.9965        | VGGFace2      | [Inception ResNet v1](https://github.com/davidsandberg/facenet/blob/master/src/models/inception_resnet_v1.py) |
 
 NOTE: If you use any of the models, please do not forget to give proper credit to those providing the training dataset as well.
 
