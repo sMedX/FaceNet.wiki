@@ -14,8 +14,6 @@ The code is tested using Tensorflow r1.7 under Ubuntu 16.04 LTS with Python Pyth
 |-----------------|--------------|------------------|-------------|
 | [20190410-013706](https://github.com/sMedX/FaceNet/tree/master/models/20190410-013706) | 0.99253+-0.00062| Megaface      | [Inception ResNet v1](https://github.com/davidsandberg/facenet/blob/master/src/models/inception_resnet_v1.py) |
 
-NOTE: If you use any of the models, please do not forget to give proper credit to those providing the training dataset as well.
-
 ## Inspiration
 The code is heavily inspired by the [OpenFace](https://github.com/cmusatyalab/openface) implementation.
 
